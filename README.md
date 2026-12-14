@@ -19,8 +19,8 @@
 
 PS. 언젠가 다시 뵙게되면 아는 척 해주세요!!
 
-                                    사랑하는 제자
-                                     김서준 올림
+사랑하는 제자
+김서준 올림
 
 ## Session 2: 👼환생 커리큘럼 <img src="assets/Compass.webp" height="30" align="absbottom">
 
